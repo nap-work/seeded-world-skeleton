@@ -5,7 +5,7 @@ makes promises, and blocks that are built one at a time and still fit their
 neighbours.
 
 It is the structure behind the world generator of
-[Junkstead](VIDEO_LINK_HERE), rewritten from scratch as a teaching example.
+[Junkstead](https://www.youtube.com/watch?v=Lug7xj2EAn8), rewritten from scratch as a teaching example.
 The video explains the idea; this is the part you can take.
 
 ![The demo: the world map on the left, one built block on the right](docs/demo.png)
