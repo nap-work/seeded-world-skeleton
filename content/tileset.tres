@@ -1,0 +1,64 @@
+[gd_resource type="Resource" script_class="TilesetConfig" load_steps=12 format=3]
+
+[ext_resource type="Script" path="res://display/tileset_config.gd" id="1"]
+[ext_resource type="Script" path="res://display/ground_pair.gd" id="2"]
+[ext_resource type="Script" path="res://display/prop_art.gd" id="3"]
+
+[sub_resource type="Resource" id="dirt"]
+script = ExtResource("2")
+inside = &"dirt"
+outside = &"grass"
+color = Color(0.66, 0.53, 0.36, 1)
+
+[sub_resource type="Resource" id="water"]
+script = ExtResource("2")
+inside = &"water"
+outside = &"grass"
+color = Color(0.29, 0.5, 0.68, 1)
+
+[sub_resource type="Resource" id="tree"]
+script = ExtResource("3")
+id = &"tree"
+color = Color(0.2, 0.42, 0.26, 1)
+shape = &"tall"
+
+[sub_resource type="Resource" id="rock"]
+script = ExtResource("3")
+id = &"rock"
+color = Color(0.56, 0.56, 0.6, 1)
+shape = &"round"
+
+[sub_resource type="Resource" id="bush"]
+script = ExtResource("3")
+id = &"bush"
+color = Color(0.33, 0.55, 0.3, 1)
+shape = &"round"
+
+[sub_resource type="Resource" id="grass"]
+script = ExtResource("3")
+id = &"grass"
+color = Color(0.3, 0.5, 0.27, 1)
+shape = &"tuft"
+
+[sub_resource type="Resource" id="wall_rock"]
+script = ExtResource("3")
+id = &"wall_rock"
+color = Color(0.36, 0.34, 0.4, 1)
+
+[sub_resource type="Resource" id="wall_trees"]
+script = ExtResource("3")
+id = &"wall_trees"
+color = Color(0.13, 0.3, 0.2, 1)
+shape = &"tall"
+
+[sub_resource type="Resource" id="wall_reeds"]
+script = ExtResource("3")
+id = &"wall_reeds"
+color = Color(0.5, 0.52, 0.3, 1)
+
+[resource]
+script = ExtResource("1")
+tile_size = 16
+base_color = Color(0.45, 0.62, 0.36, 1)
+pairs = Array[ExtResource("2")]([SubResource("dirt"), SubResource("water")])
+props = Array[ExtResource("3")]([SubResource("tree"), SubResource("rock"), SubResource("bush"), SubResource("grass"), SubResource("wall_rock"), SubResource("wall_trees"), SubResource("wall_reeds")])

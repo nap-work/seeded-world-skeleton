@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="PieceDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://content/piece_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"camp"
+rows = PackedStringArray("......", ".#..#.", "......", ".#..#.", "..D...")
+landmark = false
+color = Color(0.8, 0.5, 0.3, 1)
