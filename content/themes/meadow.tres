@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ThemeRecipe" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://content/theme_recipe.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"meadow"
+map_color = Color(0.66, 0.8, 0.5, 1)
+map_weight = 3.0
+wall = &"wall_rock"
+pond_share = 0.12
+outcrop_share = 0.1
+pieces = {"camp": 2.0, "wreck": 2.0, "rock_ring": 1.0}
+piece_count = Vector2i(2, 4)
+plants = {"bush": 0.03, "rock": 0.01, "tree": 0.015}
+grass_share = 0.5
